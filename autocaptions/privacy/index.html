@@ -6,21 +6,28 @@ main{max-width:760px;margin:0 auto;padding:32px 16px}h1{line-height:1.25}h2{marg
 @media (prefers-color-scheme:dark){body{background:#15141a;color:#ecebf2}a{color:#fb923c}}</style></head>
 <body><main>
 <h1>Auto Captions: Subtitle Maker — Privacy policy</h1>
-<p><span class="tag">No ads · No account · Usage counts you can switch off</span></p>
-<p>Effective and last updated: 3 December 2026. Developer: Thanh Bình Studio (also shown as Thanh Binh Games). Legal entity: HUONG MOC THANH DEVELOPMENT COMPANY LIMITED.</p>
+<p><span class="tag">No account · Videos stay on your phone · Free version shows ads</span></p>
+<p>Effective and last updated: 8 December 2026. Developer: Thanh Bình Studio (also shown as Thanh Binh Games). Legal entity: HUONG MOC THANH DEVELOPMENT COMPANY LIMITED.</p>
 <h2>Summary</h2>
-<p>The app has no account and no advertising. Your videos, their sound and your captions are not uploaded: speech recognition and export run on your phone. The app sends anonymous usage counts to Google Analytics for Firebase, and you can switch them off in Settings.</p>
+<p>The app has no account. Your videos, their sound and your captions are not uploaded: speech recognition and export run on your phone. The free version shows ads from Google AdMob; Google's ad SDK collects some device data, described below, and that data goes to Google, not to us. Pro removes all ads. The app sends anonymous usage counts to Google Analytics for Firebase, and you can switch them off in Settings.</p>
 <h2>Data stored on your phone</h2>
 <p>The videos you pick (or a private copy), the captions recognised from them, your edits and style choices, and whether Pro is unlocked. This data is kept in the app's private storage on your device and is not uploaded.</p>
 <p>Videos are chosen with the Android photo picker; the app sees only the videos you pick.</p>
+<h2>Ads (Google AdMob)</h2>
+<p>In the free version, the Google Mobile Ads SDK and Google's User Messaging Platform run inside the app to show full-screen ads: when you choose to watch an ad to use a Pro feature for one video, and sometimes after an export has finished. There are no banner ads, and no ad is shown while captions are being made or a video is being exported. Users with Pro see no ads, and the ad SDK is not started for them. According to Google, the SDK may collect:
+the advertising ID and other device identifiers, approximate location derived from the IP address, ad interactions (views and taps), and diagnostic and performance data.
+Google uses this data to serve, measure and personalise ads, for analytics and to prevent fraud. In the EEA, the UK and Switzerland the app asks for your consent before personalised ads, using Google's consent form; you can change your choice at any time in Settings (“Ad privacy choices”).
+Read how Google uses data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.
+You can reset or delete your advertising ID in Android Settings › Privacy › Ads. Your videos, audio and captions are never sent to the ad SDK.</p>
 <h2>Anonymous usage counts (Google Analytics for Firebase)</h2>
-<p>The app uses Google Analytics for Firebase, operated by Google as our service provider, to count anonymous usage. The app does not use the advertising ID, and it has no user accounts, so the counts are not linked to your name or email address.</p>
+<p>The app uses Google Analytics for Firebase, operated by Google as our service provider, to count anonymous usage. The app has no user accounts, so the counts are not linked to your name or email address.</p>
 <p>The app sends these events, each with a range, a code or a fixed word:</p>
 <ul>
 <li>a video project was created (length range only);</li>
 <li>speech recognition finished (processing-time range and language code, or "auto");</li>
 <li>a video or subtitle file was exported (format, and free or Pro);</li>
 <li>the Pro paywall was opened (the reason word);</li>
+<li>a rewarded ad was offered, started, watched to the end or unavailable (the reason word), and a full-screen ad was shown;</li>
 <li>a purchase started (plan), and how it ended (result and Google Play response code).</li>
 </ul>
 <p>Firebase also collects basic data automatically: an app-instance ID (a random ID created for each install), app opens and sessions, app version, Android version, device model, language and region, and in-app purchase events with product and price. The IP address is used by Google to estimate a coarse location; the app does not read your location.</p>
@@ -28,7 +35,8 @@ main{max-width:760px;margin:0 auto;padding:32px 16px}h1{line-height:1.25}h2{marg
 <p>Default: on, in every country. You can change it at any time in Settings, under "Share anonymous usage data". When it is off, the app stops sending these events. Google keeps the data it has already received under its own Firebase retention settings.</p>
 <h2>Permissions</h2>
 <ul>
-<li>Internet and network state: send the anonymous usage counts above.</li>
+<li>Internet and network state: send the anonymous usage counts above, load ads from Google AdMob and ask for ad consent.</li>
+<li>Advertising ID (com.google.android.gms.permission.AD_ID): read by the Google Mobile Ads SDK to show and measure ads. You can reset or delete it in Android Settings › Privacy › Ads.</li>
 <li>Notifications (Android 13 and newer): show progress while captions or an export run in the background. The app asks once; if you refuse, it keeps working.</li>
 <li>Foreground service and wake lock: keep speech recognition or export running with the screen off, only after you start it. The service stops when the work finishes or when you cancel it. The service runs as a data sync service.</li>
 <li>Storage (Android 9 and older only): save the exported video to Movies/AutoCaptions.</li>
