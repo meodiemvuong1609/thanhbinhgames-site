@@ -6,16 +6,22 @@ main{max-width:760px;margin:0 auto;padding:32px 16px}h1{line-height:1.25}h2{marg
 @media (prefers-color-scheme:dark){body{background:#15141a;color:#ecebf2}a{color:#fb923c}}</style></head>
 <body><main>
 <h1>GLP-1 Tracker: Shot &amp; Weight — Privacy policy</h1>
-<p><span class="tag">No ads · No account · Health data never sent by the app</span></p>
-<p>Effective and last updated: 3 December 2026. Developer: Thanh Bình Studio (also shown as Thanh Binh Games). Legal entity: HUONG MOC THANH DEVELOPMENT COMPANY LIMITED.</p>
+<p><span class="tag">No account · Health data never sent by the app · One optional ad for exports</span></p>
+<p>Effective and last updated: 9 December 2026. Developer: Thanh Bình Studio (also shown as Thanh Binh Games). Legal entity: HUONG MOC THANH DEVELOPMENT COMPANY LIMITED.</p>
 <h2>Summary</h2>
-<p>The app has no account and no advertising. Your health information is stored only on your phone, and the app does not send it anywhere. The only data the app can send is anonymous usage counts to Google Analytics for Firebase. This is on by default and you can switch it off at any time in Settings; it never includes health data.</p>
+<p>The app has no account. Your health information is stored only on your phone, and the app does not send it anywhere. The app can send anonymous usage counts to Google Analytics for Firebase; this is on by default and you can switch it off at any time in Settings, and it never includes health data. In the free version, Google's ad SDK shows a non-personalised ad only when you choose to watch one to export a report; that SDK collects some device data, described below, which goes to Google, not to us, and never includes health data. Pro removes the ad.</p>
 <h2>Data stored on your phone</h2>
 <p>Health information you type in: medications and doses, injection dates and sites, weight and height, side effects and notes, reminder times, and whether Pro is unlocked. This data is kept in the app's private storage on your device, and the app does not upload it.</p>
 <p>Exports (PDF or CSV) are created only when you tap Export, and go only where you choose to share them, for example to your doctor.</p>
 <p>This app is a personal log. It does not give medical advice and is not affiliated with any drug maker; medicine names belong to their owners. Always follow your doctor's instructions.</p>
+<h2>Ads (Google AdMob)</h2>
+<p>The free version can show one kind of ad, in one place: on the Export report screen, when you choose to watch a short ad to export PDF and CSV reports for 24 hours. There are no banner ads, no ads when you open the app, and no ads on any other screen. Users with Pro see no ads, and the ad SDK is not started for them. The app asks Google for non-personalised ads only, and it never gives your health information to the ad SDK. To load and show the ad, the Google Mobile Ads SDK and Google's User Messaging Platform run inside the app. According to Google, the SDK may collect:
+the advertising ID and other device identifiers, approximate location derived from the IP address, ad interactions (views and taps), and diagnostic and performance data.
+Google uses this data to serve and measure ads, for analytics and to prevent fraud. In the EEA, the UK and Switzerland the app shows Google's consent form before ads; you can change your choice at any time in Settings (“Ad privacy choices”).
+Read how Google uses data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.
+You can reset or delete your advertising ID in Android Settings › Privacy › Ads.</p>
 <h2>Anonymous usage counts (Google Analytics for Firebase)</h2>
-<p>On by default, in every country. You can switch it off at any time in Settings under "Share anonymous usage counts". While it is on, the app uses Google Analytics for Firebase, operated by Google as our service provider. The app does not use the advertising ID, and it has no user accounts.</p>
+<p>On by default, in every country. You can switch it off at any time in Settings under "Share anonymous usage counts". While it is on, the app uses Google Analytics for Firebase, operated by Google as our service provider. The app has no user accounts.</p>
 <p>The app sends these events, as fixed words or codes only: the Pro paywall was opened (reason word and offer word); a purchase started (plan and offer word); and how a purchase ended (result and Google Play response code). The app sends no event about doses, weight, reminders or exports.</p>
 <p>Never sent: medication names, doses, weight, symptoms, notes, dates, injection sites, or any other health data.</p>
 <p>Firebase also collects basic data automatically: an app-instance ID (a random ID created for each install), app opens and sessions, app version, Android version, device model, language and region, and in-app purchase events with product and price. The IP address is used by Google to estimate a coarse location; the app does not read your location.</p>
@@ -24,7 +30,8 @@ main{max-width:760px;margin:0 auto;padding:32px 16px}h1{line-height:1.25}h2{marg
 <ul>
 <li>Notifications (Android 13 and newer): remind you of a scheduled dose. The app asks only when you turn a reminder on.</li>
 <li>Run at startup: restore your reminders after the phone restarts.</li>
-<li>Internet and network state: send anonymous usage counts (unless you have switched them off in Settings).</li>
+<li>Internet and network state: send anonymous usage counts (unless you have switched them off in Settings), load the optional ad from Google AdMob and ask for ad consent.</li>
+<li>Advertising ID (com.google.android.gms.permission.AD_ID): read by the Google Mobile Ads SDK to show and measure the ad. You can reset or delete it in Android Settings › Privacy › Ads.</li>
 </ul>
 <h2>Purchases (Google Play)</h2><p>Pro is sold through Google Play Billing. Google handles the payment; we never see your card or payment details. The app only asks Google Play whether this Google account owns Pro, and keeps that answer on the phone.</p>
 <h2>Backup and a new phone</h2>
